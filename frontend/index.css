@@ -18,3 +18,20 @@
   padding: 4px;
   margin-bottom: 5px;
 }
+
+.navbar{
+  border-style: solid;
+  text-align: center;
+  background-color: burlywood;
+  margin-bottom: 2%;
+  padding: 10px;
+  
+  
+}
+.navbar a{
+  padding: 10px;
+  text-decoration: none;
+}
+body{
+  margin: 0px;
+}
